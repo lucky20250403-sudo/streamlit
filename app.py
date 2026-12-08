@@ -6,7 +6,7 @@ import numpy as np
 import pandas as pd
 
 st.title("Web App")
-st.write("**これがstreamlitアプリ**")
+st.write("**我们中午去吃汉堡王！！**")
 
 answer = st.button('Say hello')
 
