@@ -22,3 +22,6 @@ data = {
 map_data = pd.DataFrame(data)
 # 地図に散布図を描く
 st.map(map_data)
+from PIL import Image
+image = Image.open('dog.jpg')
+st.image(image,width=400)
