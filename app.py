@@ -8,12 +8,12 @@ import pandas as pd
 st.title("Web App")
 st.write("**我们中午去吃汉堡王！！还要吃一个冰淇淋！**")
 
-answer = st.button('Say hello')
+answer = st.button('还想吃一个芝士蛋糕')
 
 if answer == True:
      st.write('Why hello there')
 else:
-     st.write('Goodbye')
+     st.write('芝士蛋糕不可以')
     
 data = {
     'lat': np.random.randn(100) / 100 + 35.68,
